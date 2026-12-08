@@ -1,5 +1,7 @@
 # 🛒 SmartMart – E-Grocery Super Market
 
+## video link : https://drive.google.com/file/d/1QCTSHJpT35FDL0_QzWfEjmNAYi5lekqY/view?usp=sharing
+
 ## live url : https://e-grocery-super-market.vercel.app/
 
 ## 📌 About the Project
