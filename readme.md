@@ -1,6 +1,6 @@
 # 🛒 SmartMart – E-Grocery Super Market
 
-## live url : https://startling-taiyaki-9ecb00.netlify.app/](https://e-grocery-super-market.vercel.app/
+## live url : https://e-grocery-super-market.vercel.app/
 
 ## 📌 About the Project
 
